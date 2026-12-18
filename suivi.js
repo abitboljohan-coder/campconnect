@@ -1,4 +1,5 @@
-// Suivi GA4 des actions clés : demande de démo, email, téléphone, stores, réseaux.
+// Suivi GA4 des actions clés : demande de démo, email, téléphone, stores, réseaux, tarifs,
+// lecture (75 % de la page) et visite engagée (30 s sur la page).
 (function () {
   function envoyer(nom, params) { if (typeof gtag === 'function') gtag('event', nom, params || {}); }
   document.addEventListener('click', function (e) {
@@ -11,5 +12,12 @@
     else if (/apps\.apple\.com|play\.google\.com/.test(h)) envoyer('telechargement_app', { store: /apple/.test(h) ? 'app_store' : 'google_play' });
     else if (/instagram\.com|tiktok\.com|linkedin\.com/.test(h)) envoyer('reseau_social', { reseau: h.split('/')[2] });
     else if (/\/video/.test(h)) envoyer('video_presentation', { lien: texte });
+    else if (/tarifs\.html/.test(h)) envoyer('clic_tarifs', { lien: texte, page: location.pathname });
   });
+  var lu = false;
+  window.addEventListener('scroll', function () {
+    var d = document.documentElement;
+    if (!lu && (window.scrollY + window.innerHeight) / d.scrollHeight >= 0.75) { lu = true; envoyer('lecture_75', { page: location.pathname }); }
+  }, { passive: true });
+  setTimeout(function () { if (!document.hidden) envoyer('visite_engagee_30s', { page: location.pathname }); }, 30000);
 })();
