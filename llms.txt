@@ -16,7 +16,7 @@
 - Espace aux couleurs du camping (nom, logo, couleurs).
 - Publication d'animations et d'annonces avec notification à tout le camping.
 - Tableau de bord en temps réel : vacanciers présents, inscriptions, groupes actifs, signalements.
-- Mise en place en 48 h.
+- Espace prêt 48 h après réception de vos éléments.
 
 ## Tarifs
 
