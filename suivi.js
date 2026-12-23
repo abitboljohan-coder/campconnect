@@ -6,7 +6,8 @@
     var a = e.target.closest && e.target.closest('a');
     if (!a) return;
     var h = a.getAttribute('href') || '', texte = (a.textContent || '').trim().slice(0, 60);
-    if (h.indexOf('mailto:') === 0) envoyer('contact_email', { lien: texte });
+    if (/\.docx$/.test(h)) envoyer('telechargement_modele', { page: location.pathname });
+    else if (h.indexOf('mailto:') === 0) envoyer('contact_email', { lien: texte });
     else if (h.indexOf('tel:') === 0) envoyer('contact_telephone', { lien: texte });
     else if (/#contact$/.test(h)) envoyer('demande_demo', { lien: texte, page: location.pathname });
     else if (/apps\.apple\.com|play\.google\.com/.test(h)) envoyer('telechargement_app', { store: /apple/.test(h) ? 'app_store' : 'google_play' });
