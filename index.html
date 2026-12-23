@@ -316,20 +316,22 @@ footer{background:var(--gd);padding:clamp(48px,6vw,72px) clamp(20px,4vw,44px) cl
 .try-pts i{font-style:normal;flex:none;width:46px;height:46px;border-radius:14px;background:#23423A;color:#79DBDC;display:grid;place-items:center}
 .try-pts b{display:block;font-size:16px;color:var(--tx);margin-bottom:3px}
 .try-pts span{font-size:14.5px;color:var(--mu);line-height:1.6}
-.try-card{background:linear-gradient(160deg,#23423A,#1a332b);border-radius:28px;padding:clamp(28px,4vw,40px);color:#fff;text-align:center;
-  box-shadow:0 30px 70px -30px rgba(26,51,43,.7);position:relative;overflow:hidden}
-.try-card:before{content:'';position:absolute;top:-80px;right:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(121,219,220,.25),transparent 70%)}
-.try-card h3{font-family:'Playfair Display',serif;font-size:26px;line-height:1.2;margin:0 0 8px}
-.try-card p{font-size:14.5px;color:rgba(234,245,240,.7);line-height:1.6;margin:0 0 22px}
-.try-qr{display:inline-block;background:#fff;border-radius:20px;padding:14px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
-.try-qr img{display:block;width:180px;height:180px}
-.try-or{font-size:12.5px;color:rgba(234,245,240,.5);margin:18px 0 10px}
-.try-btn{display:inline-block;background:#FA8072;color:#fff;font-weight:700;font-size:15px;padding:14px 24px;border-radius:40px;text-decoration:none;
-  box-shadow:0 12px 28px -10px rgba(250,128,114,.7);transition:transform .2s}
+.try-fig{position:relative;margin:0;padding-bottom:92px}
+.try-fig:before{content:'';position:absolute;inset:-28px -28px 64px 28px;border-radius:44px;background:linear-gradient(160deg,rgba(121,219,220,.28),rgba(250,128,114,.16))}
+.try-photo{position:relative;display:block;width:100%;height:auto;aspect-ratio:1122/1402;object-fit:cover;border-radius:28px;box-shadow:0 34px 70px -28px rgba(35,66,58,.55)}
+.try-card{position:absolute;left:24px;right:24px;bottom:0;display:flex;align-items:center;gap:16px;text-align:left;
+  background:#fff;border-radius:22px;padding:16px 20px 16px 16px;box-shadow:0 22px 50px -18px rgba(35,66,58,.45)}
+.try-card h3{font-family:'Playfair Display',serif;font-size:18px;line-height:1.2;color:var(--tx);margin:0 0 4px}
+.try-card p{font-size:13.5px;color:var(--mu);line-height:1.5;margin:0 0 10px}
+.try-qr{flex:none}
+.try-qr img{display:block;width:108px;height:108px}
+.try-note{position:absolute;top:14px;right:16px;font-size:11px;color:#fff;background:rgba(20,40,35,.55);padding:4px 10px;border-radius:20px}
+.try-btn{display:inline-flex;align-items:center;min-height:44px;background:#FA8072;color:#fff;font-weight:700;font-size:14.5px;padding:0 20px;border-radius:40px;text-decoration:none;transition:transform .2s}
 .try-btn:hover{transform:translateY(-2px)}
 .try-mob{display:none}
-@media(max-width:860px){.try-wrap{grid-template-columns:1fr}}
-@media(hover:none) and (pointer:coarse),(max-width:760px){.try-qr,.try-or{display:none}.try-mob{display:block}.try-desk{display:none}}
+@media(max-width:860px){.try-wrap{grid-template-columns:1fr}.try-fig{width:100%;max-width:520px;margin:0 auto}.try-fig:before{inset:-14px -14px 78px 14px}}
+@media(hover:none) and (pointer:coarse),(max-width:760px){.try-qr{display:none}.try-mob{display:block}.try-desk{display:none}
+  .try-card{left:14px;right:14px;padding:18px;text-align:center}.try-card>div{width:100%}.try-btn{width:100%;justify-content:center}}
 
 /* ── COMPARATIF ── */
 .cmp-sect{background:#F8F8F4}
@@ -369,6 +371,7 @@ footer{background:var(--gd);padding:clamp(48px,6vw,72px) clamp(20px,4vw,44px) cl
 .ben h3{font-family:'Playfair Display',serif;font-size:22px;line-height:1.25;color:var(--tx);margin:18px 0 8px}
 .ben p{font-size:15px;color:var(--mu);line-height:1.65;margin:0}
 @media(max-width:720px){.ben-grid{grid-template-columns:1fr}}
+@media(max-width:360px){.try-fig{padding-bottom:132px}.try-fig:before{bottom:118px}}
 .try-sect{background:#F8F8F4}
 .conf-sect{background:#fff}
 .conf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
@@ -538,14 +541,19 @@ footer{background:var(--gd);padding:clamp(48px,6vw,72px) clamp(20px,4vw,44px) cl
         <li><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></svg></i><div><b>Dans leur langue</b><span>L'application s'affiche en 4 langues, pour vos vacanciers étrangers aussi.</span></div></li>
       </ul>
     </div>
-    <div class="try-card rv rv-d1">
-      <h3>Essayez comme un vacancier</h3>
-      <p class="try-desk">Scannez ce QR code avec votre téléphone : vous entrez dans notre camping de démonstration, comme le feraient vos vacanciers.</p>
-      <p class="try-mob">Entrez dans notre camping de démonstration, exactement comme le feraient vos vacanciers.</p>
-      <div class="try-qr"><img src="videos/qr-demo.svg" alt="QR code du camping de démonstration CampConnect" width="180" height="180" loading="lazy"></div>
-      <div class="try-or">ou</div>
-      <a class="try-btn" href="https://app.campconnect.fr/join/les-flots-bleus" target="_blank" rel="noopener">Ouvrir la démo →</a>
-    </div>
+    <figure class="try-fig rv rv-d1">
+      <img class="try-photo" src="images/accueil-camping-1122.webp" srcset="images/accueil-camping-720.webp 720w, images/accueil-camping-1122.webp 1122w" sizes="(max-width:860px) 92vw, 500px" width="1122" height="1402" loading="lazy" decoding="async" alt="À l'accueil d'un camping, une réceptionniste présente l'affiche CampConnect et son QR code à un couple qui a déjà l'application ouverte sur son téléphone">
+      <span class="try-note">Image d'illustration</span>
+      <figcaption class="try-card">
+        <div class="try-qr"><img src="videos/qr-demo.svg" alt="QR code du camping de démonstration CampConnect" width="108" height="108" loading="lazy"></div>
+        <div>
+          <h3>Essayez comme un vacancier</h3>
+          <p class="try-desk">Scannez, vous êtes dans notre camping de démonstration.</p>
+          <p class="try-mob">Entrez dans notre camping de démonstration.</p>
+          <a class="try-btn" href="https://app.campconnect.fr/join/les-flots-bleus" target="_blank" rel="noopener">Ouvrir la démo →</a>
+        </div>
+      </figcaption>
+    </figure>
   </div>
 </section>
 
