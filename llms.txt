@@ -1,6 +1,6 @@
 # CampConnect
 
-> CampConnect est une application mobile française (iOS et Android) pour les campings. Elle aide les vacanciers à se rencontrer pendant leur séjour et aide le gérant à informer tout le camping et à remplir ses animations.
+> CampConnect est l'application française (iOS, Android et web) qui réunit les vacanciers d'un camping. À ne pas confondre avec Camp'n'Connect, application allemande pour campeurs et vanlifers, sans lien. Elle aide les vacanciers à se rencontrer pendant leur séjour et aide le gérant à informer tout le camping et à remplir ses animations.
 
 ## Pour les vacanciers
 
@@ -36,6 +36,7 @@
 - [Livret d'accueil numérique](https://www.campconnect.fr/livret-accueil-camping.html)
 - [Carte interactive du camping](https://www.campconnect.fr/carte-gps-camping.html)
 - [Groupes et messagerie entre vacanciers](https://www.campconnect.fr/chat-camping.html)
+- [Guide : comment moderniser son camping en 2027](https://www.campconnect.fr/blog/moderniser-son-camping.html)
 - [Blog des gérants de camping](https://www.campconnect.fr/blog.html)
 
 ## Contact
