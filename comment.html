@@ -18,7 +18,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="description" content="Digitalisez votre camping en 4 étapes : logo, couleurs, carte GPS, QR code. Espace prêt 48 h après réception de vos éléments, sans compétence technique.">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{--green-dark:#23423A;--green-deep:#1a332b;--green-mid:#d9604a;--green-main:#FA8072;--green-light:#FA8072;--green-pale:#9BB98F;--green-bg:#eaf5f0;--cream:#F8F8F4;--text:#1c1c1c;--text-muted:#6b6b6b;--max:780px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -40,7 +41,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;height:60px;display:flex;ali
 .page-label{font-size:11px;font-weight:600;color:var(--green-pale);letter-spacing:2px;text-transform:uppercase;opacity:0.6;margin-bottom:14px}
 .page-title{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,52px);font-weight:900;color:white;line-height:1.12;margin-bottom:16px}
 .page-title em{color:var(--green-light);font-style:italic}
-.page-sub{font-size:clamp(14px,1.7vw,16px);color:rgba(155,185,143,0.55);max-width:500px;margin:0 auto;line-height:1.75}
+.page-sub{font-size:clamp(14px,1.7vw,16px);color:rgba(255,255,255,.8);max-width:500px;margin:0 auto;line-height:1.75}
 
 section{padding:clamp(56px,7vw,88px) clamp(20px,4vw,40px)}
 .section-inner{max-width:var(--max);margin:0 auto}
@@ -127,7 +128,7 @@ footer{background:var(--green-dark);padding:32px clamp(20px,4vw,40px);text-align
       <a href="tarifs.html" class="nav-link">Tarifs</a>
       <a href="blog.html" class="nav-link">Blog</a>
       <a href="apropos.html" class="nav-link">À propos</a>
-      <a href="/#contact" class="nav-cta">Rejoindre le pilote</a>
+      <a href="#apercu" class="nav-cta">Voir mon camping</a>
     </div>
   </div>
 </nav>
@@ -174,7 +175,7 @@ footer{background:var(--green-dark);padding:32px clamp(20px,4vw,40px);text-align
       <div class="step reveal">
         <div class="step-num">3</div>
         <div>
-          <div class="step-title">On forme votre équipe en 1 heure</div>
+          <div class="step-title">On forme votre équipe en 30 minutes</div>
           <div class="step-desc">Une session visio avec votre responsable accueil ou animation. On parcourt le dashboard gérant ensemble : placer des POIs sur la carte satellite, publier une animation, envoyer une notification push, lire les statistiques. Un guide PDF vous est remis à l'issue.</div>
           <div class="step-pills">
             <span class="step-pill">J+2 à J+4</span>
@@ -235,7 +236,7 @@ footer{background:var(--green-dark);padding:32px clamp(20px,4vw,40px);text-align
         <div class="tl-dot"></div>
         <div class="tl-content">
           <div class="tl-event">Premiers vacanciers — votre app est vivante</div>
-          <div class="tl-detail">Scan du QR code → installation en 3s → carte GPS → groupes → chat.</div>
+          <div class="tl-detail">Scan du QR code → l'app s'ouvre → carte GPS → groupes → chat.</div>
         </div>
       </div>
       <div class="tl-row">
@@ -262,7 +263,7 @@ footer{background:var(--green-dark);padding:32px clamp(20px,4vw,40px);text-align
           <div class="vac-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
           <div>
             <div class="vac-title">Scan du QR code à l'accueil</div>
-            <div class="vac-desc">En 3 secondes, l'app est installée. Pas de compte, pas de formulaire.</div>
+            <div class="vac-desc">L'app s'ouvre tout de suite dans le navigateur, ou s'installe depuis le store. Pas de compte ni de mot de passe.</div>
           </div>
         </div>
       </div>
@@ -324,7 +325,7 @@ footer{background:var(--green-dark);padding:32px clamp(20px,4vw,40px);text-align
     <div class="tech-row">
       <div class="tech-card reveal">
         <div class="tech-dot"></div>
-        <div><div class="tech-text">Hébergement France</div><div class="tech-sub">OVH, données en Europe</div></div>
+        <div><div class="tech-text">Données en Europe</div><div class="tech-sub">Hébergées par Supabase, en Europe</div></div>
       </div>
       <div class="tech-card reveal">
         <div class="tech-dot"></div>
@@ -336,7 +337,7 @@ footer{background:var(--green-dark);padding:32px clamp(20px,4vw,40px);text-align
       </div>
       <div class="tech-card reveal">
         <div class="tech-dot"></div>
-        <div><div class="tech-text">Hébergé en Europe</div><div class="tech-sub">données cloisonnées par camping</div></div>
+        <div><div class="tech-text">Cloisonnement</div><div class="tech-sub">Chaque camping a ses propres données</div></div>
       </div>
       <div class="tech-card reveal">
         <div class="tech-dot"></div>
@@ -382,12 +383,14 @@ footer{background:var(--green-dark);padding:32px clamp(20px,4vw,40px);text-align
     <h2 style="font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,36px);font-weight:700;color:white;margin-bottom:12px;line-height:1.2" class="reveal">Prêt à essayer pour la saison 2027 ?</h2>
     <p style="font-size:15px;color:rgba(155,185,143,0.5);margin-bottom:28px;max-width:400px;margin-left:auto;margin-right:auto;line-height:1.7" class="reveal">Gratuit pour 5 campings pilotes. Espace prêt 48 h après réception de vos éléments.</p>
     <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap" class="reveal">
-      <a href="/#contact" style="display:inline-block;background:var(--green-main);color:white;font-size:14px;font-weight:600;padding:13px 26px;border-radius:30px;text-decoration:none">Postuler au pilote gratuit →</a>
+      <a href="#apercu" style="display:inline-block;background:var(--green-main);color:white;font-size:14px;font-weight:600;padding:13px 26px;border-radius:30px;text-decoration:none">Postuler au pilote gratuit →</a>
       <a href="tarifs.html" style="display:inline-block;background:transparent;color:var(--green-pale);font-size:14px;font-weight:600;padding:13px 26px;border-radius:30px;text-decoration:none;border:1px solid rgba(155,185,143,0.35)">Voir les tarifs</a>
     </div>
   </div>
 </section>
 
+<section id="apercu" data-apercu></section>
+<script src="/apercu.js" defer></script>
 <footer>
   <div class="footer-logo"><img src="logo-mark.png" alt="" style="height:22px;width:22px;vertical-align:middle;margin-right:6px">CampConnect</div>
   <div style="display:flex;gap:20px;justify-content:center;margin:12px 0">

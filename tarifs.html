@@ -21,7 +21,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Combien coûte une application mobile pour un camping ?","acceptedAnswer":{"@type":"Answer","text":"CampConnect propose 3 formules : Découverte à 490 €/an (jusqu'à 50 emplacements), Essentiel à 790 €/an (jusqu'à 200 emplacements) et Premium à 1 290 €/an (200+ emplacements). Soit dès 41 €/mois tout inclus. Une offre pilote 100% gratuite est disponible pour 5 campings sélectionnés en 2027."}},{"@type":"Question","name":"Qu'est-ce qu'une application pour camping ?","acceptedAnswer":{"@type":"Answer","text":"Une application pour camping est un outil mobile mis à disposition des vacanciers pendant leur séjour : carte GPS du camping, animations, chat entre vacanciers et livret d'accueil numérique — le tout personnalisé aux couleurs du camping."}},{"@type":"Question","name":"Comment digitaliser mon camping rapidement ?","acceptedAnswer":{"@type":"Answer","text":"CampConnect permet de digitaliser votre camping simplement : vous envoyez votre logo et vos couleurs, on s'occupe du reste. Vos vacanciers accèdent via QR code, sans compétence technique de votre part."}},{"@type":"Question","name":"Comment les vacanciers téléchargent-ils l'application camping ?","acceptedAnswer":{"@type":"Answer","text":"Vos vacanciers scannent le QR code affiché à la réception et accèdent à l'app en moins d'une minute, sans compte ni mot de passe. Une application mobile native iOS et Android, sans friction d'installation."}},{"@type":"Question","name":"Peut-on personnaliser l'application aux couleurs de son camping ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Chaque camping personnalise son espace dans l'app CampConnect : nom, logo, couleur principale et secondaire. Vos vacanciers voient instantanément votre identité visuelle."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{--green-dark:#23423A;--green-deep:#1a332b;--green-mid:#d9604a;--green-main:#FA8072;--green-light:#FA8072;--green-pale:#9BB98F;--green-bg:#eaf5f0;--cream:#F8F8F4;--text:#1c1c1c;--text-muted:#6b6b6b;--max:820px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -41,7 +41,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;height:60px;display:flex;ali
 .page-label{display:inline-block;font-size:11px;font-weight:600;color:var(--green-pale);letter-spacing:2px;text-transform:uppercase;margin-bottom:14px;opacity:0.6}
 .page-title{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,54px);font-weight:900;color:white;line-height:1.12;margin-bottom:14px}
 .page-title span{color:var(--green-light);font-style:italic}
-.page-sub{font-size:clamp(14px,1.7vw,17px);color:rgba(155,185,143,0.55);max-width:480px;margin:0 auto;line-height:1.7}
+.page-sub{font-size:clamp(14px,1.7vw,17px);color:rgba(255,255,255,.8);max-width:480px;margin:0 auto;line-height:1.7}
 section{padding:clamp(56px,7vw,88px) clamp(20px,4vw,40px)}
 .section-inner{max-width:var(--max);margin:0 auto}
 .section-label{display:inline-block;font-size:10px;font-weight:600;color:var(--green-main);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
@@ -308,22 +308,22 @@ footer{background:var(--green-dark);padding:32px clamp(20px,4vw,40px);text-align
       <div class="sim-sliders">
         <div class="sim-row">
           <span class="sim-label">Emplacements</span>
-          <input type="range" class="sim-slider" min="50" max="500" value="150" step="10" id="empl" oninput="calcROI()">
+          <input type="range" class="sim-slider" min="50" max="500" value="150" step="10" id="empl" aria-label="Nombre d'emplacements" oninput="calcROI()">
           <span class="sim-val" id="v-empl">150</span>
         </div>
         <div class="sim-row">
           <span class="sim-label">Taux occupation moyen</span>
-          <input type="range" class="sim-slider" min="40" max="95" value="70" step="5" id="occ" oninput="calcROI()">
+          <input type="range" class="sim-slider" min="40" max="95" value="70" step="5" id="occ" aria-label="Taux d'occupation en %" oninput="calcROI()">
           <span class="sim-val" id="v-occ">70%</span>
         </div>
         <div class="sim-row">
           <span class="sim-label">Durée séjour moy. (j)</span>
-          <input type="range" class="sim-slider" min="3" max="14" value="7" step="1" id="dur" oninput="calcROI()">
+          <input type="range" class="sim-slider" min="3" max="14" value="7" step="1" id="dur" aria-label="Durée moyenne du séjour en jours" oninput="calcROI()">
           <span class="sim-val" id="v-dur">7j</span>
         </div>
         <div class="sim-row">
           <span class="sim-label">Saison ouverte (mois)</span>
-          <input type="range" class="sim-slider" min="3" max="12" value="6" step="1" id="mois" oninput="calcROI()">
+          <input type="range" class="sim-slider" min="3" max="12" value="6" step="1" id="mois" aria-label="Mois d'ouverture" oninput="calcROI()">
           <span class="sim-val" id="v-mois">6</span>
         </div>
       </div>

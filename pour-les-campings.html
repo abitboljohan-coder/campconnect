@@ -26,7 +26,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CampConnect","applicationCategory":"BusinessApplication","operatingSystem":"iOS, Android","description":"Application mobile personnalisable pour directeurs de campings 3-5 étoiles. Carte GPS interactive, groupes spontanés, chat temps réel, agenda animations, livret d'accueil numérique et dashboard gérant.","url":"https://www.campconnect.fr/pour-les-campings.html","featureList":["Carte satellite GPS interactive","Groupes thématiques spontanés","Chat temps réel entre vacanciers","Agenda des animations avec inscriptions","Livret d'accueil numérique","Dashboard gérant temps réel","Espace personnalisé (logo et couleurs)"],"publisher":{"@type":"Organization","name":"CampConnect","url":"https://www.campconnect.fr"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{--gd:#23423A;--gdp:#1a332b;--gm:#d9604a;--gn:#FA8072;--gl:#FA8072;--gp:#9BB98F;--gb:#eaf5f0;--cr:#F8F8F4;--tx:#1c1c1c;--mu:#6b6b6b;--mx:1100px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -172,7 +172,7 @@ footer{background:var(--gd);border-top:1px solid rgba(155,185,143,0.12);padding:
       <a href="comment.html" class="nk">Comment ça marche</a>
       <a href="blog.html" class="nk">Blog</a>
       <a href="apropos.html" class="nk">À propos</a>
-      <a href="/#apercu" class="nc">Voir mon camping</a>
+      <a href="#apercu" class="nc">Voir mon camping</a>
     </div>
   </div>
 </nav>
@@ -184,7 +184,7 @@ footer{background:var(--gd);border-top:1px solid rgba(155,185,143,0.12);padding:
     <h1 class="htitle">Une application mobile<br><em>pour votre camping</em></h1>
     <p class="hsub">Transformez le séjour de vos vacanciers avec une application native iOS et Android. Moins d'isolement, plus d'animations remplies, et votre équipe qui gagne du temps.</p>
     <div class="hbtns">
-      <a href="/#apercu" class="bp">Voir mon camping dans l'app →</a>
+      <a href="#apercu" class="bp">Voir mon camping dans l'app →</a>
       <a href="tarifs.html" class="bg">Voir les tarifs</a>
     </div>
   </div>
@@ -294,7 +294,7 @@ footer{background:var(--gd);border-top:1px solid rgba(155,185,143,0.12);padding:
           <div style="font-size:19px;font-weight:700;color:#fff;margin-bottom:6px">Aucun développement nécessaire</div>
           <div style="font-size:13px;color:rgba(155,185,143,0.6)">On configure tout pour vous : plan, couleurs, animations de démo. Prêt 48 h après réception de vos éléments.</div>
         </div>
-        <a href="/#apercu" style="background:var(--gn);color:#fff;font-size:14px;font-weight:700;padding:14px 28px;border-radius:30px;text-decoration:none;white-space:nowrap;flex-shrink:0;transition:background .2s">Démarrer gratuitement →</a>
+        <a href="#apercu" style="background:var(--gn);color:#fff;font-size:14px;font-weight:700;padding:14px 28px;border-radius:30px;text-decoration:none;white-space:nowrap;flex-shrink:0;transition:background .2s">Démarrer gratuitement →</a>
       </div>
 
     </div>
@@ -383,13 +383,15 @@ footer{background:var(--gd);border-top:1px solid rgba(155,185,143,0.12);padding:
     <h2 class="cta-title">Prêt à transformer le séjour<br>de vos <em>vacanciers</em> ?</h2>
     <p class="cta-sub">Démarrez gratuitement. Aucune carte bancaire requise. Votre espace est prêt 48 h après réception de vos éléments.</p>
     <div class="cta-btns">
-      <a href="/#apercu" class="bp">Voir mon camping dans l'app →</a>
+      <a href="#apercu" class="bp">Voir mon camping dans l'app →</a>
       <a href="tarifs.html" class="bg">Voir les tarifs</a>
     </div>
     <p class="cta-note">Formation de 30 min incluse</p>
   </div>
 </section>
 
+<section id="apercu" data-apercu></section>
+<script src="/apercu.js" defer></script>
 <footer>
   <div class="fi">
     <a href="/" class="flogo"><img src="logo-mark.png" alt="" style="height:22px;width:22px;vertical-align:middle;margin-right:6px">Camp<span>Connect</span></a>
