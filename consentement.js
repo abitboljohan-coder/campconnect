@@ -46,7 +46,7 @@
     bandeau.className = 'cc-cookies';
     bandeau.setAttribute('role', 'region');
     bandeau.setAttribute('aria-label', 'Choix des cookies');
-    bandeau.innerHTML = '<p>Nous aimerions utiliser Google Analytics pour savoir quelles pages sont utiles. Vous pouvez refuser, le site marche pareil. <a href="/confidentialite.html#cookies">En savoir plus</a></p>' +
+    bandeau.innerHTML = '<p>Acceptez-vous les cookies de mesure de visites ? <a href="/confidentialite.html#cookies">En savoir plus</a></p>' +
       '<div><button type="button" data-choix="non">Refuser</button><button type="button" data-choix="oui">Accepter</button></div>';
     bandeau.addEventListener('click', function (e) {
       var c = e.target.getAttribute('data-choix');
