@@ -56,14 +56,8 @@ footer{background:var(--green-dark);padding:clamp(32px,4vw,48px) clamp(20px,4vw,
 .fl:hover{color:var(--green-light)}
 .fcopy{font-size:12px;color:rgba(255,255,255,0.25)}
 </style>
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PRTR7LJLGD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag("js", new Date());
-  gtag("config", "G-PRTR7LJLGD");
-</script>
+<!-- Google Analytics, seulement avec accord -->
+<script src="/consentement.js" defer></script>
 <style>.cc-rs{text-align:center;margin:22px 0 16px}.cc-rs-t{font-size:13px;font-weight:600;color:rgba(255,255,255,.85);margin:0 0 10px;letter-spacing:.02em}.cc-rs-l{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.cc-rs-l a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid rgba(155,185,143,.4);color:#fff!important;font-size:13px;font-weight:600;text-decoration:none!important;margin:0!important;transition:background .2s}.cc-rs-l a:hover{background:rgba(155,185,143,.18)}.cc-rs-l svg{width:18px;height:18px;flex:none}</style>
 <script src="/suivi.js" defer></script>
 </head>
@@ -106,11 +100,13 @@ footer{background:var(--green-dark);padding:clamp(32px,4vw,48px) clamp(20px,4vw,
       <li>Le contenu des signalements adressés à l'équipe du camping (catégorie, description, lieu)</li>
       <li>Le contenu des petites annonces et objets trouvés publiés</li>
       <li>Un identifiant technique d'appareil, et un jeton de notification si l'utilisateur accepte les notifications</li>
-      <li>Une position GPS approximative, uniquement pour vérifier la présence au camping et afficher la carte</li>
+      <li>Votre position GPS précise, si vous l'autorisez, uniquement quand l'application est ouverte : pour vérifier que vous êtes au camping et vous situer sur la carte. Vous pouvez refuser et entrer avec le QR code ou le code de la réception</li>
     </ul>
-    <p><strong>Nous ne collectons pas</strong> d'adresse email, de numéro de téléphone, de données bancaires, ni de suivi de déplacement. La position n'est jamais enregistrée en continu ni partagée avec les autres vacanciers.</p>
+    <p>Dans l'application, <strong>nous ne demandons pas</strong> aux vacanciers d'adresse email, de numéro de téléphone, de données bancaires, ni de suivi de déplacement. La position n'est jamais enregistrée en continu ni partagée avec les autres vacanciers.</p>
     <p>L'indicateur « en ligne » affiche uniquement un <strong>nombre</strong> de personnes actuellement connectées dans le camping. Il ne conserve aucun historique et ne révèle l'identité de personne.</p>
     <p>La météo affichée provient d'un service tiers (Open-Meteo) interrogé avec les coordonnées <em>du camping</em>, jamais avec votre position personnelle.</p>
+
+    <p><strong>Sur le site campconnect.fr</strong>, si vous remplissez un formulaire en tant que gérant, nous recevons les informations que vous y saisissez (nom, email, camping, message), uniquement pour vous répondre.</p>
 
     <h2>Utilisation des données</h2>
     <p>Les données collectées sont utilisées exclusivement pour :</p>
@@ -147,12 +143,14 @@ footer{background:var(--green-dark);padding:clamp(32px,4vw,48px) clamp(20px,4vw,
     <p>À défaut d'action de votre part, vos données sont supprimées automatiquement à la fin de votre séjour.</p>
     <p>La procédure complète, y compris pour les comptes gérants, est détaillée sur notre page <a href="suppression-donnees.html">suppression de vos données</a>.</p>
 
-    <h2>Cookies</h2>
-    <p>Le site vitrine campconnect.fr n'utilise pas de cookies de tracking ou publicitaires. L'application app.campconnect.fr utilise uniquement des cookies techniques nécessaires à l'authentification et au maintien de session.</p>
+    <h2 id="cookies" style="scroll-margin-top:80px">Cookies</h2>
+    <p><strong>Site campconnect.fr :</strong> avec votre accord seulement, nous utilisons Google Analytics pour mesurer les visites (pages vues, clics, type d'appareil, région approximative). Google dépose alors des cookies dont le nom commence par « _ga », conservés 13 mois au maximum, et peut traiter ces données hors de l'Union européenne. Sans votre accord, Google Analytics n'est pas chargé.</p>
+    <p>Votre choix est gardé 6 mois sur votre appareil. Vous pouvez le changer à tout moment avec « Gérer les cookies », en bas de chaque page.</p>
+    <p><strong>Application app.campconnect.fr :</strong> elle n'utilise pas Google Analytics, seulement le stockage technique nécessaire à la connexion et au maintien de session.</p>
 
     <h2>Contact</h2>
     <p>Pour toute question relative à la protection de vos données : <a href="mailto:contact@campconnect.fr">contact@campconnect.fr</a></p>
-    <p>Dernière mise à jour : septembre 2026</p>
+    <p>Dernière mise à jour : 25 décembre 2026</p>
 
   </div>
 </section>
